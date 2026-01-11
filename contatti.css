@@ -1,0 +1,131 @@
+.body {
+
+ margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(cont.png);
+    background-attachment: fixed;
+    background-position: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+}
+
+.titolo-pagina {
+    margin-bottom: 40px;
+    font-size: 3em;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+
+.blocco-modulo {
+    background-color: rgb(49, 49, 148);
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 320px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.campo-input {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.campo-input:focus {
+    outline: none;
+    transform: scale(1.02);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+.pulsante-invio {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ffcc00;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.pulsante-invio:hover {
+    background-color: #e6b800;
+    transform: scale(1.05);
+}
+
+
+
+.checkbox {
+    display: none;
+
+}
+
+.menu-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    font-size: 26px;
+    background-color: black;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+z-index: 9999;
+}
+
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -250px;          
+    width: 250px;
+    height: 100vh;
+   
+    padding: 20px;
+    color: white;
+    transition: left 0.3s ease;
+        border-radius: 0 15px 15px 0;
+z-index: 9998;
+}
+
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 15px 0;
+    font-size: 18px;
+    transition: color 0.2s;
+    
+}
+
+
+.checkbox:checked ~ .sidebar {
+    left: 0;
+    background-image:url(menùspazio.png);
+    z-index: 1;
+}
+
+.checkbox:checked + .menu-btn {
+    left: 270px; 
+    z-index: 2;
+}
+
+.logo  {
+  
+background-color:snow ;
+width: 50px;
+height: 50px;
+margin-top: 380px;
+}

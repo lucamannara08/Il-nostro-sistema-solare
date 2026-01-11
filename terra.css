@@ -1,0 +1,157 @@
+.body {
+    background-image: url(spazio1.png);
+    background-attachment: fixed;
+}
+
+
+.checkbox {
+    display: none;
+
+}
+
+.menu-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    font-size: 26px;
+    background-color: black;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+z-index: 9999;
+}
+
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -250px;          
+    width: 250px;
+    height: 100vh;
+   
+    padding: 20px;
+    color: white;
+    transition: left 0.3s ease;
+        border-radius: 0 15px 15px 0;
+z-index: 9998;
+}
+
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 15px 0;
+    font-size: 18px;
+    transition: color 0.2s;
+    
+}
+
+
+.checkbox:checked ~ .sidebar {
+    left: 0;
+    background-image:url(menùspazio.png);
+    z-index: 1;
+     z-index: 9998;
+}
+
+.checkbox:checked + .menu-btn {
+    left: 270px; 
+    z-index: 9999;
+}
+.logo {
+    background-color: snow;
+    width: 50px;
+    height: 50px;
+    margin-top: 380px;
+}
+
+.h1 {
+    text-align: center;
+    color: white;
+    font-size: 50px;
+}
+
+.contenitore {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin-top: 200px; 
+    height: 700px; 
+}
+
+.img {
+    width: 300px;
+    height: 300px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.checkboxterra {
+    display: none;
+}
+
+.paragrafo1,
+.paragrafo2,
+.paragrafo3,
+.paragrafo4,
+.paragrafo5,
+.paragrafo6,
+.paragrafo7,
+.paragrafo8 {
+    position: absolute;
+    width: 300px;
+    padding: 10px;
+    border: solid black;
+    border-radius: 10px;
+    background-color: rgb(49, 49, 148);
+    color: white;
+    opacity: 0;
+    transform-origin: top left;
+  transform: scale(0.1) translateX(750px) translateY(500px);
+    transition: transform 0.5s ease 0.2s, opacity 0.3s ease 0.4s;
+    z-index: 5;
+   box-shadow: 0 0 10px 5px rgb(49, 49, 148);
+}
+.checkboxterra:checked ~ .paragrafo1 {
+    transform: scale(1) translateX(-520px) translateY(-200px);
+    opacity: 0.8;
+}
+
+.checkboxterra:checked ~ .paragrafo2 {
+    transform: scale(1) translateX(520px) translateY(-200px);
+    opacity: 0.8;
+}
+
+.checkboxterra:checked ~ .paragrafo3 {
+    transform: scale(1) translateX(-520px) translateY(50px);
+    opacity: 0.8;
+}
+
+.checkboxterra:checked ~ .paragrafo4 {
+    transform: scale(1) translateX(520px) translateY(50px);
+    opacity: 0.8;
+}
+
+.checkboxterra:checked ~ .paragrafo5 {
+    transform: scale(1) translateX(-520px) translateY(350px);
+    opacity: 0.8;
+}
+
+.checkboxterra:checked ~ .paragrafo6 {
+    transform: scale(1) translateX(0px) translateY(-200px);
+    opacity: 0.8;
+}
+
+.checkboxterra:checked ~ .paragrafo7 {
+    transform: scale(1) translateX(0px) translateY(350px);
+    opacity: 0.8;
+}
+
+.checkboxterra:checked ~ .paragrafo8 {
+    transform: scale(1) translateX(520px) translateY(350px);
+    opacity: 0.8;
+}
+

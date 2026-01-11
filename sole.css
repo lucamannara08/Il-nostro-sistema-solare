@@ -1,0 +1,276 @@
+ .body {
+    background-image: url(solefondo.png);
+
+   background-attachment: fixed;
+ }
+
+
+ 
+
+.checkbox {
+    display: none;
+
+}
+
+.menu-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    font-size: 26px;
+    background-color: black;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+z-index: 9999;
+}
+
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -250px;          
+    width: 250px;
+    height: 100vh;
+   
+    padding: 20px;
+    color: white;
+    transition: left 0.3s ease;
+        border-radius: 0 15px 15px 0;
+z-index: 9998;
+}
+
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 15px 0;
+    font-size: 18px;
+    transition: color 0.2s;
+    
+}
+
+
+.checkbox:checked ~ .sidebar {
+    left: 0;
+    background-image:url(menùspazio.png);
+    z-index: 1;
+}
+
+.checkbox:checked + .menu-btn {
+    left: 270px; 
+    z-index: 2;
+}
+
+
+.logo  {
+  
+background-color:snow ;
+width: 50px;
+height: 50px;
+margin-top: 380px;
+}
+
+
+.Titolo {
+text-align: center;
+color: orange;
+font-size: 60px;
+margin-top: 40px;
+
+}
+
+.fotoetestosole {
+display: flex;
+margin-left: 100px;
+margin-right: 100px;
+
+}
+
+.fotosole {
+height: 400px;
+animation: pulse 1.5s infinite;
+filter: drop-shadow(5px 5px 5px orange);
+object-fit: cover;
+margin-left: auto;
+margin-right: auto;
+border-radius: 100%;
+
+
+}
+
+@keyframes pulse {
+    0% { filter:drop-shadow(0 0 0 orange) ;
+
+    }
+ 25% {
+filter: drop-shadow(5px 5px 5px orange);
+
+ }
+50% {
+   filter: drop-shadow(5x 5px 5px orangered);
+}
+75% {filter: drop-shadow(5px 5px 5px orange);}
+
+100% { filter: drop-shadow( 0 0 0 orange) ;}
+}
+
+
+
+.testo {
+    transform: scale(0.1) translateX(0) translateY(100px);
+    opacity: 0;
+    transition: transform 0.5s ease, opacity 0.3s ease;
+    position: absolute;
+    width: 300px;
+    padding: 25px;
+    border-radius: 30px;
+    background-color: orange;
+    color: white;
+    border: solid black;
+   box-shadow: 0 0 10px 5px orange;
+}
+
+.testo2 {
+    transform: scale(0.1) translateX(0) translateY(100px);
+    opacity: 0;
+    transition: transform 0.5s ease, opacity 0.3s ease;
+    position: absolute;
+    width: 300px;
+    padding: 25px;
+    border-radius: 30px;
+    background-color: orange;
+    color: white;
+    border: solid black;
+    
+box-shadow: 0 0 10px 5px orange;
+}
+
+
+
+.h1{
+   text-align: center;
+    margin-bottom: 0px;
+color: orange;
+font-size: 30px;
+
+}
+
+.checkboxsole {
+    display: none;
+}
+
+
+
+.paragrafodim {
+   transform: scale(0.1) translateX(0) translateY(100px);
+   display: block;
+    transform-origin: top left; 
+    opacity: 0; 
+ transition: transform 0.5s ease 0.2s, opacity 0.3s ease 0.4s;
+    position: absolute; 
+   border-radius: 30px;
+    width: 300px; 
+    color: white;
+    transition: transform 0.5s ease 0.3s, opacity 0.3s ease 0.4s;
+padding: 25px;
+background-color: orange;
+  transform-origin: top left; 
+position: absolute;
+border: solid black ;
+box-shadow: 0 0 10px 5px orange;
+}
+
+.labelsole {
+    cursor: pointer;
+    transition: border 0.2s;
+}
+
+.checkboxsole:checked ~ .paragrafodim {
+    transform: translateY(550px);
+
+display: block;
+    color: white;
+    background-color: orange;
+    opacity: 0.8;
+    border-radius: 30px;
+    display: block;
+}
+
+
+.paragrafodim2 {
+   transform: scale(0.1) translateX(0) translateY(100px);
+   display: block;
+    transform-origin: top left; 
+    opacity: 0; 
+ transition: transform 0.5s ease 0.2s, opacity 0.3s ease 0.4s;
+    position: absolute; 
+   border-radius: 30px;
+    width: 300px; 
+    color: white;
+    transition: transform 0.5s ease 0.3s, opacity 0.3s ease 0.4s;
+padding: 25px;
+background-color: orange;
+  transform-origin: top left; 
+position: absolute;
+box-shadow: 0 0 10px 5px orange;
+border: solid black;
+}
+
+
+.checkboxsole:checked ~ .paragrafodim2 {
+    transform: translateY(550px) translateX(500px);
+
+display: block;
+    color: white;
+    background-color: orange;
+    opacity: 0.8;
+    border-radius: 30px;
+    display: block;
+}
+
+.paragrafodim3 {
+   transform: scale(0.1) translateX(0) translateY(100px);
+   display: block;
+    transform-origin: top left; 
+    opacity: 0; 
+ transition: transform 0.5s ease 0.2s, opacity 0.3s ease 0.4s;
+    position: absolute; 
+   border-radius: 30px;
+    width: 300px; 
+    color: white;
+    transition: transform 0.5s ease 0.3s, opacity 0.3s ease 0.4s;
+padding: 25px;
+background-color: orange;
+  transform-origin: top left; 
+position: absolute;
+border: solid black;
+box-shadow: 0 0 10px 5px orange;
+}
+
+
+
+.checkboxsole:checked ~ .paragrafodim3 {
+    transform: translateY(550px) translateX(1100px);
+
+display: block;
+    color: white;
+    background-color: orange;
+    opacity: 0.8;
+    border-radius: 30px;
+    display: block;
+}
+
+.checkboxsole:checked ~ .testo {
+    transform: scale(1) translateX(1100px) translateY(0px);
+    opacity: 0.8;
+}
+
+
+
+.checkboxsole:checked ~ .testo2 {
+    transform: scale(1) translateX(500px) translateY(0px);
+    opacity: 0.8;
+}
